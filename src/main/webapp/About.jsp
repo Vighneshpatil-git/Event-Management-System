@@ -115,7 +115,7 @@ p {
 
 
 			<div class="team-member">
-				<!-- <img src="/VighneshPatil.jpg" alt="Team Member 1" /> -->
+				<img src="/VighneshPatil.jpg" alt="Team Member 1" />
 				<h3>Vighnesh Patil</h3>
 				<p>Backend Developer</p>
 			</div>
